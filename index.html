@@ -552,6 +552,79 @@
             </a>
           </div>
         </div>
+
+        <!-- Interactive Safari Cost Calculator -->
+        <div class="calculator-card" id="cost-calculator">
+          <div>
+            <span class="eyebrow">Instant Group Estimator</span>
+            <h3>Interactive Rajaji Safari Cost Calculator</h3>
+            <p style="font-size: 0.9rem; margin-bottom: 1.1rem;">
+              Select your group size and visitor type to calculate the exact Gypsy, Guide, and
+              Uttarakhand Forest Department permit breakdown.
+            </p>
+            <div class="calc-inputs">
+              <div class="form-group">
+                <label for="calc-visitor">Visitor Type</label>
+                <select id="calc-visitor">
+                  <option value="indian">Indian Tourist (Domestic)</option>
+                  <option value="foreigner">Foreigner (International)</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="calc-zone">Safari Zone</label>
+                <select id="calc-zone">
+                  <option value="Chilla Zone">Chilla Zone</option>
+                  <option value="Ranipur Zone Haridwar">Ranipur Zone Haridwar</option>
+                  <option value="Motichur Zone">Motichur Zone</option>
+                  <option value="Jhilmil Jhel Zone">Jhilmil Jhel Zone</option>
+                  <option value="Chillawali Mohand Zone">Chillawali Mohand Zone</option>
+                  <option value="Vindhyawasini Zone">Vindhyawasini Zone</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="calc-adults">Adults (Max 6 / Gypsy)</label>
+                <input type="number" id="calc-adults" min="1" max="6" value="2" />
+              </div>
+              <div class="form-group">
+                <label for="calc-children">Children (5–12 yrs, &lt;5 Free)</label>
+                <input type="number" id="calc-children" min="0" max="4" value="0" />
+              </div>
+              <div class="form-group" style="grid-column: 1 / -1; margin-bottom: 0;">
+                <label for="calc-pickup">Optional Hotel / Station Pickup</label>
+                <select id="calc-pickup">
+                  <option value="0">Self-Report at Safari Gate (₹0)</option>
+                  <option value="1000">Haridwar Hotel / Railway Station Pickup (+₹1,000)</option>
+                  <option value="1500">Rishikesh / Tapovan Pickup (+₹1,500)</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <div class="calc-summary">
+            <h3>Estimated Safari Breakdown</h3>
+            <ul class="calc-breakdown">
+              <li><span>4x4 Gypsy Charge (up to 6 guests)</span><strong id="calc-gypsy-cost">₹3,000</strong></li>
+              <li><span>Certified Nature Guide Fee</span><strong id="calc-guide-cost">₹1,000</strong></li>
+              <li><span>Govt. Entry Permits (Adults + Kids)</span><strong id="calc-permit-cost">₹1,000</strong></li>
+              <li><span>Gypsy Road Tax / Entry Fee</span><strong id="calc-tax-cost">₹250</strong></li>
+              <li><span>Pickup &amp; Drop</span><strong id="calc-pickup-cost">₹0 (Gate Reporting)</strong></li>
+            </ul>
+            <div class="calc-total-row">
+              <span>Estimated Total</span>
+              <strong id="calc-total-cost">₹5,250</strong>
+            </div>
+            <p class="calc-per-person" id="calc-per-person">Approx. ₹2,625 per person (2 guests)</p>
+            <a
+              id="calc-wa-btn"
+              href="https://wa.me/919012887483"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-whatsapp btn-full"
+            >
+              Send This Quote on WhatsApp →
+            </a>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -626,6 +699,70 @@
                 </tr>
               </tbody>
             </table>
+          </div>
+        </div>
+
+        <!-- How to Reach Rajaji & Best Time for Wildlife (AEO/GEO) -->
+        <div class="reach-calendar-grid" style="margin-top: 2.5rem;" id="how-to-reach">
+          <div class="aeo-card">
+            <span class="eyebrow">Travel &amp; Distance Guide</span>
+            <h3>How to Reach Rajaji National Park Gates</h3>
+            <p style="font-size: 0.9rem;">
+              Rajaji is easily accessible by rail, road, and air from Haridwar, Rishikesh, Dehradun, and Delhi NCR.
+            </p>
+            <table class="info-table">
+              <thead>
+                <tr>
+                  <th>Starting Point</th>
+                  <th>Distance to Gates</th>
+                  <th>Travel Time</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Haridwar Junction (Rail)</strong></td>
+                  <td>Motichur ~8 km • Ranipur ~12 km • Chilla ~20 km</td>
+                  <td>15–40 mins</td>
+                </tr>
+                <tr>
+                  <td><strong>Rishikesh / Tapovan</strong></td>
+                  <td>Chilla Gate ~22 km • Motichur ~18 km</td>
+                  <td>30–40 mins</td>
+                </tr>
+                <tr>
+                  <td><strong>Dehradun Airport (DED)</strong></td>
+                  <td>Motichur ~32 km • Chilla ~42 km</td>
+                  <td>45–65 mins</td>
+                </tr>
+                <tr>
+                  <td><strong>New Delhi (via NH-334)</strong></td>
+                  <td>~220 km to Haridwar / Rajaji Corridor</td>
+                  <td>4.5–5.5 hrs</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="aeo-card" id="best-time">
+            <span class="eyebrow">Wildlife Sighting Calendar</span>
+            <h3>Best Time to Visit Rajaji for Wildlife</h3>
+            <p style="font-size: 0.9rem;">
+              Each season offers distinct wildlife movement across the Shivalik forests and Ganga riverbeds.
+            </p>
+            <div class="season-pills">
+              <div class="season-box">
+                <strong>Nov – Feb (Winter Peak): Elephants &amp; Migratory Birds</strong>
+                <p>Crisp mornings, large wild Asian elephant herds in Chilla, Barasingha in Jhilmil Jheel, and 150+ bird species.</p>
+              </div>
+              <div class="season-box summer">
+                <strong>Mar – 15 June (Summer): Tigers &amp; Leopards</strong>
+                <p>Thinner forest undergrowth and warm afternoons bring Bengal tigers, leopards, and sloth bears near waterholes.</p>
+              </div>
+              <div class="season-box monsoon">
+                <strong>16 June – 14 Nov (Monsoon Closure &amp; Gohari Note)</strong>
+                <p>Core zones (Chilla, Motichur, Ranipur, Jhilmil) close for monsoon. Ask Mr. Jeeshan Malik about Gohari Range weather advisories.</p>
+              </div>
+            </div>
           </div>
         </div>
       </div>
