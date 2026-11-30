@@ -1294,3 +1294,341 @@ p {
     padding: 1.4rem;
   }
 }
+
+/* ==========================================================================
+   Hero Video, Tariff Breakdown, Timings Tables & Client Media Gallery
+   ========================================================================== */
+
+.hero-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.brand-logo-img {
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+/* Tariff Breakdown (Indians vs Foreigners) */
+.tariff-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.tariff-card {
+  background-color: var(--white);
+  border: 2px solid var(--forest-800);
+  border-radius: var(--radius-md);
+  padding: 1.5rem;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+}
+
+.tariff-card.international {
+  border-color: #e69d2c;
+}
+
+.tariff-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+
+.tariff-pill {
+  display: inline-block;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 0.28rem 0.75rem;
+  border-radius: 999px;
+  background-color: #e6f2eb;
+  color: var(--forest-800);
+}
+
+.tariff-card.international .tariff-pill {
+  background-color: #fef3dc;
+  color: #b5650d;
+}
+
+.tariff-title {
+  font-size: 1.3rem;
+  margin: 0.35rem 0 0;
+}
+
+.tariff-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.tariff-table th {
+  background-color: var(--forest-800);
+  color: var(--white);
+  text-align: left;
+  padding: 0.65rem 0.85rem;
+  font-weight: 600;
+}
+
+.tariff-table th:first-child {
+  border-radius: 6px 0 0 0;
+}
+
+.tariff-table th:last-child {
+  border-radius: 0 6px 0 0;
+}
+
+.tariff-table td {
+  padding: 0.75rem 0.85rem;
+  border-bottom: 1px solid var(--sand-200);
+  vertical-align: top;
+}
+
+.tariff-table td strong {
+  color: var(--forest-800);
+  font-size: 1rem;
+}
+
+.tariff-card.international .tariff-table td strong {
+  color: #b8730a;
+}
+
+.tariff-table td small {
+  display: block;
+  font-size: 0.78rem;
+  color: var(--ink-500);
+}
+
+.tariff-note {
+  margin-top: auto;
+  padding-top: 0.9rem;
+  font-size: 0.82rem;
+  color: var(--ink-700);
+}
+
+/* All-Inclusive Package Estimate Banner */
+.estimate-banner {
+  background: linear-gradient(135deg, var(--forest-950) 0%, var(--forest-800) 100%);
+  color: var(--white);
+  border-radius: var(--radius-lg);
+  padding: 2rem;
+  box-shadow: var(--shadow-md);
+  margin-bottom: 1.25rem;
+}
+
+.estimate-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.25rem;
+  margin-bottom: 1.25rem;
+}
+
+.estimate-top h3 {
+  color: var(--white);
+  font-size: 1.5rem;
+  margin-bottom: 0.35rem;
+}
+
+.estimate-top p {
+  color: rgba(255, 255, 255, 0.85);
+  margin: 0;
+}
+
+.estimate-price-box {
+  background-color: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: var(--radius-md);
+  padding: 0.9rem 1.35rem;
+  text-align: center;
+}
+
+.estimate-price-box span {
+  display: block;
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.estimate-price-box strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1.55rem;
+  color: #f5cc66;
+  margin: 0.15rem 0;
+}
+
+.estimate-zones-box {
+  background-color: rgba(0, 0, 0, 0.22);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: var(--radius-md);
+  padding: 1rem 1.25rem;
+  margin-bottom: 1.35rem;
+}
+
+.zone-pills-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0.55rem 0 0.75rem;
+}
+
+.zone-pill {
+  background-color: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  color: var(--white);
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 0.32rem 0.75rem;
+  border-radius: 999px;
+}
+
+.directors-banner {
+  background-color: var(--forest-900);
+  color: var(--white);
+  border-radius: var(--radius-md);
+  padding: 1.5rem 2rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.directors-banner h3 {
+  color: var(--white);
+  margin-bottom: 0.25rem;
+}
+
+.directors-banner p {
+  color: rgba(255, 255, 255, 0.86);
+  margin: 0;
+}
+
+/* Timings Two-Column Tables */
+.timings-tables-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin-top: 1.75rem;
+}
+
+.timing-table-card {
+  background-color: var(--white);
+  border: 1px solid var(--sand-200);
+  border-radius: var(--radius-md);
+  padding: 1.35rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.timing-table-card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 0.9rem;
+}
+
+/* Client Media Gallery (Photos & Videos) */
+.media-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.gallery-photo-card {
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--sand-200);
+  background-color: var(--white);
+  box-shadow: var(--shadow-sm);
+}
+
+.gallery-photo-card img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.gallery-photo-card figcaption {
+  padding: 0.55rem 0.75rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--ink-700);
+}
+
+.video-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.video-card {
+  background-color: var(--white);
+  border: 1px solid var(--sand-200);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+
+.video-card video {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  background-color: #000;
+  display: block;
+}
+
+.video-card p {
+  padding: 0.65rem 0.9rem;
+  margin: 0;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--forest-950);
+}
+
+.host-profile-card {
+  display: flex;
+  align-items: center;
+  gap: 1.1rem;
+  margin-bottom: 1.25rem;
+  background-color: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: var(--radius-md);
+  padding: 0.9rem 1.1rem;
+}
+
+.host-avatar {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #f4a46a;
+  flex-shrink: 0;
+}
+
+@media (max-width: 960px) {
+  .tariff-grid,
+  .timings-tables-grid,
+  .video-gallery-grid {
+    grid-template-columns: 1fr;
+  }
+  .media-gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .media-gallery-grid {
+    grid-template-columns: 1fr;
+  }
+}

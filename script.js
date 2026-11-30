@@ -1,9 +1,8 @@
 /**
- * Rajaji Wild Trails — Interactive Booking & UI Logic
+ * Haridwar Tiger Safari — Interactive Booking & UI Logic
  */
 (() => {
-  // Update this number to Jeeshan Malik's active WhatsApp number (with country code, no '+')
-  const WHATSAPP_NUMBER = '919876543210';
+  const WHATSAPP_NUMBER = '919675667921';
 
   const navToggle = document.getElementById('nav-toggle');
   const primaryNav = document.getElementById('primary-nav');
@@ -22,7 +21,6 @@
     currentYearEl.textContent = String(new Date().getFullYear());
   }
 
-  // Prevent selecting past dates
   if (dateInput) {
     const today = new Date().toISOString().split('T')[0];
     dateInput.min = today;
@@ -31,7 +29,6 @@
     }
   }
 
-  // Mobile navigation toggle
   if (navToggle && primaryNav) {
     navToggle.addEventListener('click', () => {
       const isOpen = primaryNav.classList.toggle('open');
@@ -53,7 +50,6 @@
     }
   }
 
-  // Pre-select safari zone from zone cards
   document.querySelectorAll('.select-zone-btn').forEach((btn) => {
     btn.addEventListener('click', () => {
       const zone = btn.getAttribute('data-zone');
@@ -64,7 +60,6 @@
     });
   });
 
-  // Pre-select package from package cards
   document.querySelectorAll('.select-pkg-btn').forEach((btn) => {
     btn.addEventListener('click', () => {
       const pkg = btn.getAttribute('data-package');
@@ -75,7 +70,6 @@
     });
   });
 
-  // Form validation & WhatsApp inquiry builder
   if (bookingForm) {
     bookingForm.addEventListener('submit', (event) => {
       event.preventDefault();
@@ -84,8 +78,8 @@
 
       const name = document.getElementById('guest-name')?.value.trim() || '';
       const phone = document.getElementById('guest-phone')?.value.trim() || '';
-      const zone = zoneSelect?.value || 'Chilla Range';
-      const pkg = packageSelect?.value || 'Standard Jungle Jeep Safari (3 Hours)';
+      const zone = zoneSelect?.value || 'Chilla Zone';
+      const pkg = packageSelect?.value || 'Complete Jeep Safari Package (INR 3,500 - 5,000)';
       const date = dateInput?.value || '';
       const slot = document.getElementById('safari-slot')?.value || '';
       const guests = document.getElementById('guest-count')?.value || '2';
@@ -103,13 +97,13 @@
       }
 
       const lines = [
-        'Hello Jeeshan, I would like to book a Rajaji National Park Jeep Safari:',
+        'Hello Haridwar Tiger Safari (Jishan Rehman / Shahrukh Rehman), I would like to book a Rajaji National Park Jeep Safari:',
         `• Name: ${name}`,
         `• Phone: ${phone}`,
         `• Zone: ${zone}`,
         `• Package: ${pkg}`,
         `• Date: ${date}`,
-        `• Slot: ${slot}`,
+        `• Shift: ${slot}`,
         `• Guests: ${guests}`,
         `• Pickup: ${pickup}`,
       ];
@@ -129,7 +123,6 @@
     });
   }
 
-  // Copy inquiry text fallback
   if (copyInquiryBtn && inquiryPreview) {
     copyInquiryBtn.addEventListener('click', async () => {
       try {
