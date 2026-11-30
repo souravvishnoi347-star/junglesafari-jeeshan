@@ -2,7 +2,7 @@
  * Haridwar Tiger Safari — Interactive Booking & UI Logic
  */
 (() => {
-  const WHATSAPP_NUMBER = '919675667921';
+  const WHATSAPP_NUMBER = '919012887483';
 
   const navToggle = document.getElementById('nav-toggle');
   const primaryNav = document.getElementById('primary-nav');
@@ -97,7 +97,7 @@
       }
 
       const lines = [
-        'Hello Haridwar Tiger Safari (Jishan Rehman / Shahrukh Rehman), I would like to book a Rajaji National Park Jeep Safari:',
+        'Hello Haridwar Tiger Safari (Mr. Jeeshan Malik), I would like to book a Rajaji National Park Jeep Safari:',
         `• Name: ${name}`,
         `• Phone: ${phone}`,
         `• Zone: ${zone}`,
