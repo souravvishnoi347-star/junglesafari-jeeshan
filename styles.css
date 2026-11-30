@@ -1632,3 +1632,41 @@ p {
     grid-template-columns: 1fr;
   }
 }
+
+/* Social Media Links (Instagram & YouTube) */
+.social-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 0.85rem;
+}
+
+.social-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.45rem 0.85rem;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  border: 1px solid var(--sand-200);
+  background-color: var(--white);
+  color: var(--forest-950);
+  transition: transform 0.15s ease, border-color 0.15s ease;
+}
+
+.social-pill:hover {
+  transform: translateY(-1px);
+  border-color: var(--amber-500);
+}
+
+.site-footer .social-pill {
+  background-color: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.18);
+  color: var(--white);
+}
+
+.site-footer .social-pill:hover {
+  border-color: #f4a46a;
+  color: #f4a46a;
+}
