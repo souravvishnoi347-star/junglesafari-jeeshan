@@ -1831,13 +1831,13 @@ p {
    ========================================================================== */
 
 .top-bar-marquee {
-  background-color: var(--forest-950);
-  color: #fde4cf;
-  font-size: 0.82rem;
+  background-color: #163d26;
+  color: #ffffff;
+  font-size: 0.88rem;
   font-weight: 600;
-  padding: 0.45rem 0;
+  padding: 0.5rem 0;
   overflow: hidden;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
 }
 
 .ticker-wrap {
@@ -1848,10 +1848,12 @@ p {
 
 .ticker-track {
   display: inline-flex;
+  width: max-content;
   align-items: center;
-  gap: 3rem;
+  gap: 4rem;
+  white-space: nowrap;
   will-change: transform;
-  animation: hjs-ticker 28s linear infinite;
+  animation: hjs-ticker 22s linear infinite;
 }
 
 .ticker-wrap:hover .ticker-track {
