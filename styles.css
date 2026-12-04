@@ -1825,3 +1825,56 @@ p {
     height: 40px;
   }
 }
+
+/* ==========================================================================
+   Running Compliance Marquee Ticker in Top Bar
+   ========================================================================== */
+
+.top-bar-marquee {
+  background-color: var(--forest-950);
+  color: #fde4cf;
+  font-size: 0.82rem;
+  font-weight: 600;
+  padding: 0.45rem 0;
+  overflow: hidden;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.ticker-wrap {
+  width: 100%;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.ticker-track {
+  display: inline-flex;
+  align-items: center;
+  gap: 3rem;
+  will-change: transform;
+  animation: hjs-ticker 28s linear infinite;
+}
+
+.ticker-wrap:hover .ticker-track {
+  animation-play-state: paused;
+}
+
+.ticker-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+@keyframes hjs-ticker {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ticker-track {
+    animation: none;
+  }
+}
