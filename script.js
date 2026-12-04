@@ -1,5 +1,5 @@
 /**
- * Haridwar Tiger Safari — Interactive Booking & UI Logic
+ * Haridwarjunglesafari — Interactive Booking & UI Logic
  */
 (() => {
   const WHATSAPP_NUMBER = '919012887483';
@@ -97,7 +97,7 @@
       }
 
       const lines = [
-        'Hello Haridwar Tiger Safari (Mr. Jeeshan Malik), I would like to book a Rajaji National Park Jeep Safari:',
+        'Hello Haridwarjunglesafari (Mr. Jeeshan Malik), I would like to book a Rajaji National Park Jeep Safari:',
         `• Name: ${name}`,
         `• Phone: ${phone}`,
         `• Zone: ${zone}`,
@@ -191,7 +191,7 @@
     if (waBtn) {
       const pickupLabel = pickupEl.options[pickupEl.selectedIndex]?.text || 'Gate Reporting';
       const msg = [
-        'Hello Mr. Jeeshan Malik (Haridwar Tiger Safari), I calculated my Rajaji Safari estimate:',
+        'Hello Mr. Jeeshan Malik (Haridwarjunglesafari), I calculated my Rajaji Safari estimate:',
         `• Visitor Type: ${isForeigner ? 'Foreigner' : 'Indian'}`,
         `• Zone: ${zone}`,
         `• Adults: ${adults}, Children (5–12 yrs): ${children}`,
