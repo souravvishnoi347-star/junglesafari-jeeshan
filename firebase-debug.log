@@ -1,0 +1,22 @@
+[debug] [2026-12-04T07:50:37.403Z] ----------------------------------------------------------------------
+[debug] [2026-12-04T07:50:37.407Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\soura\AppData\Local\npm-cache\_npx\ba4f1959e38407b5\node_modules\firebase-tools\lib\bin\firebase.js deploy --only hosting --project haridwar-tiger-safari
+[debug] [2026-12-04T07:50:37.407Z] CLI Version:   15.38.1
+[debug] [2026-12-04T07:50:37.407Z] Platform:      win32
+[debug] [2026-12-04T07:50:37.407Z] Node Version:  v24.15.0
+[debug] [2026-12-04T07:50:37.407Z] Detected Agent: antigravity
+[debug] [2026-12-04T07:50:37.408Z] Time:          Fri Dec 04 2026 13:20:37 GMT+0530 (India Standard Time)
+[debug] [2026-12-04T07:50:37.408Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-12-04T07:50:42.352Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-12-04T07:50:42.352Z] > authorizing via signed-in user (souravvishnoi221@gmail.com)
+[debug] [2026-12-04T07:50:42.352Z] [iam] checking project haridwar-tiger-safari for permissions ["firebase.projects.get","firebasehosting.sites.update"]
+[debug] [2026-12-04T07:50:42.376Z] Checked if tokens are valid: false, expires at: 1796368489473
+[debug] [2026-12-04T07:50:42.377Z] Checked if tokens are valid: false, expires at: 1796368489473
+[debug] [2026-12-04T07:50:42.377Z] > refreshing access token with scopes: []
+[debug] [2026-12-04T07:50:42.383Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-12-04T07:50:42.383Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-12-04T07:50:42.720Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2026-12-04T07:50:42.720Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-12-04T07:50:42.738Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/haridwar-tiger-safari:testIamPermissions [none]
+[debug] [2026-12-04T07:50:42.739Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/haridwar-tiger-safari:testIamPermissions  x-goog-user-project=haridwar-tiger-safari
+[debug] [2026-12-04T07:50:42.739Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/haridwar-tiger-safari:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
